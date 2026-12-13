@@ -1,0 +1,828 @@
+{
+  "role": "Software Engineer",
+  "location": "India",
+  "summary": "The Software Engineer market in India included 20 relevant unique job postings as of 2026-12-13. 10 postings were dated within the last 30 days; job-posting data does not establish available candidate supply.",
+  "insights": [
+    {
+      "finding": "20 relevant unique postings were analysed.",
+      "confidence": "Medium",
+      "justification": "Based on 20 supporting postings and 100% evidence quality. Counts are based on retrieved unique postings only.",
+      "supporting_posting_count": 20,
+      "supporting_posting_ids": [
+        "simulated-adzuna:software-021",
+        "simulated-adzuna:software-022",
+        "simulated-adzuna:software-023",
+        "simulated-adzuna:software-024",
+        "simulated-adzuna:software-025",
+        "simulated-adzuna:software-026",
+        "simulated-adzuna:software-027",
+        "simulated-adzuna:software-028",
+        "simulated-adzuna:software-029",
+        "simulated-adzuna:software-030",
+        "simulated-adzuna:software-031",
+        "simulated-adzuna:software-032",
+        "simulated-adzuna:software-033",
+        "simulated-adzuna:software-034",
+        "simulated-adzuna:software-035",
+        "simulated-adzuna:software-036",
+        "simulated-adzuna:software-037",
+        "simulated-adzuna:software-038",
+        "simulated-adzuna:software-039",
+        "simulated-adzuna:software-040"
+      ]
+    },
+    {
+      "finding": "10 postings were dated within the last 30 days.",
+      "confidence": "Medium",
+      "justification": "Based on 10 supporting postings and 100% evidence quality. Posting dates are not a measure of candidate availability.",
+      "supporting_posting_count": 10,
+      "supporting_posting_ids": [
+        "simulated-adzuna:software-021",
+        "simulated-adzuna:software-022",
+        "simulated-adzuna:software-023",
+        "simulated-adzuna:software-024",
+        "simulated-adzuna:software-025",
+        "simulated-adzuna:software-026",
+        "simulated-adzuna:software-027",
+        "simulated-adzuna:software-028",
+        "simulated-adzuna:software-029",
+        "simulated-adzuna:software-030"
+      ]
+    },
+    {
+      "finding": "Example Labs had 7 postings.",
+      "confidence": "Low",
+      "justification": "Based on 7 supporting postings and 100% evidence quality.",
+      "supporting_posting_count": 7,
+      "supporting_posting_ids": [
+        "simulated-adzuna:software-022",
+        "simulated-adzuna:software-025",
+        "simulated-adzuna:software-028",
+        "simulated-adzuna:software-031",
+        "simulated-adzuna:software-034",
+        "simulated-adzuna:software-037",
+        "simulated-adzuna:software-040"
+      ]
+    },
+    {
+      "finding": "Sample Systems had 7 postings.",
+      "confidence": "Low",
+      "justification": "Based on 7 supporting postings and 100% evidence quality.",
+      "supporting_posting_count": 7,
+      "supporting_posting_ids": [
+        "simulated-adzuna:software-021",
+        "simulated-adzuna:software-024",
+        "simulated-adzuna:software-027",
+        "simulated-adzuna:software-030",
+        "simulated-adzuna:software-033",
+        "simulated-adzuna:software-036",
+        "simulated-adzuna:software-039"
+      ]
+    },
+    {
+      "finding": "India Tech had 6 postings.",
+      "confidence": "Low",
+      "justification": "Based on 7 supporting postings and 100% evidence quality.",
+      "supporting_posting_count": 6,
+      "supporting_posting_ids": [
+        "simulated-adzuna:software-023",
+        "simulated-adzuna:software-026",
+        "simulated-adzuna:software-029",
+        "simulated-adzuna:software-032",
+        "simulated-adzuna:software-035",
+        "simulated-adzuna:software-038"
+      ]
+    },
+    {
+      "finding": "Annual compensation P25-P50-P75 was 1,150,000-1,300,000-1,400,000 INR; salary disclosure was 65.0%.",
+      "confidence": "Medium",
+      "justification": "Based on 13 supporting postings and 65% evidence quality. Only parseable, period-known, convertible salaries are included.",
+      "supporting_posting_count": 13,
+      "supporting_posting_ids": [
+        "simulated-adzuna:software-021",
+        "simulated-adzuna:software-023",
+        "simulated-adzuna:software-024",
+        "simulated-adzuna:software-026",
+        "simulated-adzuna:software-027",
+        "simulated-adzuna:software-029",
+        "simulated-adzuna:software-030",
+        "simulated-adzuna:software-032",
+        "simulated-adzuna:software-033",
+        "simulated-adzuna:software-035",
+        "simulated-adzuna:software-036",
+        "simulated-adzuna:software-038",
+        "simulated-adzuna:software-039"
+      ]
+    },
+    {
+      "finding": "SQL appeared in 10 postings (50.0%).",
+      "confidence": "Medium",
+      "justification": "Based on 20 supporting postings and 100% evidence quality. Skills are included only when supported by quoted source evidence.",
+      "supporting_posting_count": 10,
+      "supporting_posting_ids": [
+        "simulated-adzuna:software-021",
+        "simulated-adzuna:software-025",
+        "simulated-adzuna:software-026",
+        "simulated-adzuna:software-027",
+        "simulated-adzuna:software-031",
+        "simulated-adzuna:software-032",
+        "simulated-adzuna:software-033",
+        "simulated-adzuna:software-037",
+        "simulated-adzuna:software-038",
+        "simulated-adzuna:software-039"
+      ]
+    },
+    {
+      "finding": "JavaScript appeared in 8 postings (40.0%).",
+      "confidence": "Medium",
+      "justification": "Based on 20 supporting postings and 100% evidence quality. Skills are included only when supported by quoted source evidence.",
+      "supporting_posting_count": 8,
+      "supporting_posting_ids": [
+        "simulated-adzuna:software-021",
+        "simulated-adzuna:software-022",
+        "simulated-adzuna:software-027",
+        "simulated-adzuna:software-028",
+        "simulated-adzuna:software-033",
+        "simulated-adzuna:software-034",
+        "simulated-adzuna:software-039",
+        "simulated-adzuna:software-040"
+      ]
+    },
+    {
+      "finding": "Docker appeared in 7 postings (35.0%).",
+      "confidence": "Medium",
+      "justification": "Based on 20 supporting postings and 100% evidence quality. Skills are included only when supported by quoted source evidence.",
+      "supporting_posting_count": 7,
+      "supporting_posting_ids": [
+        "simulated-adzuna:software-022",
+        "simulated-adzuna:software-023",
+        "simulated-adzuna:software-028",
+        "simulated-adzuna:software-029",
+        "simulated-adzuna:software-034",
+        "simulated-adzuna:software-035",
+        "simulated-adzuna:software-040"
+      ]
+    },
+    {
+      "finding": "PostgreSQL appeared in 7 postings (35.0%).",
+      "confidence": "Medium",
+      "justification": "Based on 20 supporting postings and 100% evidence quality. Skills are included only when supported by quoted source evidence.",
+      "supporting_posting_count": 7,
+      "supporting_posting_ids": [
+        "simulated-adzuna:software-021",
+        "simulated-adzuna:software-026",
+        "simulated-adzuna:software-027",
+        "simulated-adzuna:software-032",
+        "simulated-adzuna:software-033",
+        "simulated-adzuna:software-038",
+        "simulated-adzuna:software-039"
+      ]
+    },
+    {
+      "finding": "AWS appeared in 6 postings (30.0%).",
+      "confidence": "Medium",
+      "justification": "Based on 20 supporting postings and 100% evidence quality. Skills are included only when supported by quoted source evidence.",
+      "supporting_posting_count": 6,
+      "supporting_posting_ids": [
+        "simulated-adzuna:software-023",
+        "simulated-adzuna:software-024",
+        "simulated-adzuna:software-029",
+        "simulated-adzuna:software-030",
+        "simulated-adzuna:software-035",
+        "simulated-adzuna:software-036"
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "salary_band": {
+      "available": true,
+      "currency": "INR",
+      "period": "annual",
+      "p25": 1150000.0,
+      "p75": 1400000.0,
+      "unavailable_reason": null
+    },
+    "top_skills": [
+      "SQL",
+      "JavaScript",
+      "Docker",
+      "PostgreSQL",
+      "AWS"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Hard to fill",
+    "reason": "Recent postings and broad skill demand indicate active competition; postings do not measure available candidate supply."
+  },
+  "run_notes": {
+    "original_request": "Software Engineer, India",
+    "clarification_questions": [],
+    "human_answers": {},
+    "unique_postings_analysed": 20,
+    "relevant_postings": 20,
+    "analysed_postings": 20,
+    "failed_postings": 0,
+    "search_retries_used": 2,
+    "target_currency": "INR",
+    "salary_period": "annual",
+    "assumptions": [
+      "Annualized hourly compensation assumes 2,080 working hours per year.",
+      "INR selected as the documented default currency for India.",
+      "simulated-adzuna:software-022: No compensation was disclosed.",
+      "simulated-adzuna:software-025: No compensation was disclosed.",
+      "simulated-adzuna:software-028: No compensation was disclosed.",
+      "simulated-adzuna:software-031: No compensation was disclosed.",
+      "simulated-adzuna:software-034: No compensation was disclosed.",
+      "simulated-adzuna:software-037: No compensation was disclosed.",
+      "simulated-adzuna:software-040: No compensation was disclosed.",
+      "Exchange rates sourced from identity."
+    ],
+    "exclusions": [
+      "simulated-adzuna:software-022: No parseable compensation was disclosed.",
+      "simulated-adzuna:software-025: No parseable compensation was disclosed.",
+      "simulated-adzuna:software-028: No parseable compensation was disclosed.",
+      "simulated-adzuna:software-031: No parseable compensation was disclosed.",
+      "simulated-adzuna:software-034: No parseable compensation was disclosed.",
+      "simulated-adzuna:software-037: No parseable compensation was disclosed.",
+      "simulated-adzuna:software-040: No parseable compensation was disclosed."
+    ],
+    "analysis_warnings": [
+      "Structured market narrative failed after 2 attempt(s): AttributeError. Deterministic summary used."
+    ],
+    "data_limitations": [
+      "Job postings are a proxy for observed hiring demand, not actual candidate supply.",
+      "Salary statistics include only parsed salaries with known periods and verified currency conversion."
+    ],
+    "analysis_date": "2026-12-13"
+  },
+  "statistics": {
+    "analysis_date": "2026-12-13T09:22:09.201558Z",
+    "demand": {
+      "as_of": "2026-12-13T09:22:09.201558Z",
+      "total_relevant_postings": 20,
+      "last_7_days": 0,
+      "days_8_to_30": 10,
+      "days_31_to_90": 10,
+      "older_than_90_days": 0,
+      "unknown_date_count": 0,
+      "future_date_count": 0,
+      "recency_supporting_ids": {
+        "7": [],
+        "8_30": [
+          "simulated-adzuna:software-021",
+          "simulated-adzuna:software-022",
+          "simulated-adzuna:software-023",
+          "simulated-adzuna:software-024",
+          "simulated-adzuna:software-025",
+          "simulated-adzuna:software-026",
+          "simulated-adzuna:software-027",
+          "simulated-adzuna:software-028",
+          "simulated-adzuna:software-029",
+          "simulated-adzuna:software-030"
+        ],
+        "31_90": [
+          "simulated-adzuna:software-031",
+          "simulated-adzuna:software-032",
+          "simulated-adzuna:software-033",
+          "simulated-adzuna:software-034",
+          "simulated-adzuna:software-035",
+          "simulated-adzuna:software-036",
+          "simulated-adzuna:software-037",
+          "simulated-adzuna:software-038",
+          "simulated-adzuna:software-039",
+          "simulated-adzuna:software-040"
+        ],
+        "older": [],
+        "unknown": [],
+        "future": []
+      },
+      "employer_counts": [
+        {
+          "employer": "Example Labs",
+          "posting_count": 7,
+          "supporting_posting_ids": [
+            "simulated-adzuna:software-022",
+            "simulated-adzuna:software-025",
+            "simulated-adzuna:software-028",
+            "simulated-adzuna:software-031",
+            "simulated-adzuna:software-034",
+            "simulated-adzuna:software-037",
+            "simulated-adzuna:software-040"
+          ]
+        },
+        {
+          "employer": "Sample Systems",
+          "posting_count": 7,
+          "supporting_posting_ids": [
+            "simulated-adzuna:software-021",
+            "simulated-adzuna:software-024",
+            "simulated-adzuna:software-027",
+            "simulated-adzuna:software-030",
+            "simulated-adzuna:software-033",
+            "simulated-adzuna:software-036",
+            "simulated-adzuna:software-039"
+          ]
+        },
+        {
+          "employer": "India Tech",
+          "posting_count": 6,
+          "supporting_posting_ids": [
+            "simulated-adzuna:software-023",
+            "simulated-adzuna:software-026",
+            "simulated-adzuna:software-029",
+            "simulated-adzuna:software-032",
+            "simulated-adzuna:software-035",
+            "simulated-adzuna:software-038"
+          ]
+        }
+      ],
+      "top_employers": [
+        "Example Labs",
+        "Sample Systems",
+        "India Tech"
+      ],
+      "notes": []
+    },
+    "compensation": {
+      "relevant_postings": 20,
+      "disclosed_postings": 13,
+      "parseable_postings": 13,
+      "normalized_postings": 13,
+      "predicted_postings": 0,
+      "excluded_postings": 7,
+      "disclosure_percentage": 65.0,
+      "target_currency": "INR",
+      "salary_period": "annual",
+      "p25": 1150000.0,
+      "p50": 1300000.0,
+      "p75": 1400000.0,
+      "iqr": 250000.0,
+      "observations": [
+        {
+          "posting_id": "simulated-adzuna:software-021",
+          "representative_annual_salary": 1050000.0,
+          "currency": "INR",
+          "original_min": 900000.0,
+          "original_max": 1200000.0,
+          "original_currency": "INR",
+          "original_period": "annual",
+          "predicted": false,
+          "exchange_rate": 1.0,
+          "exchange_rate_date": "2026-11-23",
+          "exchange_rate_source": "identity",
+          "assumptions": []
+        },
+        {
+          "posting_id": "simulated-adzuna:software-023",
+          "representative_annual_salary": 1150000.0,
+          "currency": "INR",
+          "original_min": 1000000.0,
+          "original_max": 1300000.0,
+          "original_currency": "INR",
+          "original_period": "annual",
+          "predicted": false,
+          "exchange_rate": 1.0,
+          "exchange_rate_date": "2026-11-21",
+          "exchange_rate_source": "identity",
+          "assumptions": []
+        },
+        {
+          "posting_id": "simulated-adzuna:software-024",
+          "representative_annual_salary": 1200000.0,
+          "currency": "INR",
+          "original_min": 1050000.0,
+          "original_max": 1350000.0,
+          "original_currency": "INR",
+          "original_period": "annual",
+          "predicted": false,
+          "exchange_rate": 1.0,
+          "exchange_rate_date": "2026-11-20",
+          "exchange_rate_source": "identity",
+          "assumptions": []
+        },
+        {
+          "posting_id": "simulated-adzuna:software-026",
+          "representative_annual_salary": 1300000.0,
+          "currency": "INR",
+          "original_min": 1150000.0,
+          "original_max": 1450000.0,
+          "original_currency": "INR",
+          "original_period": "annual",
+          "predicted": false,
+          "exchange_rate": 1.0,
+          "exchange_rate_date": "2026-11-18",
+          "exchange_rate_source": "identity",
+          "assumptions": []
+        },
+        {
+          "posting_id": "simulated-adzuna:software-027",
+          "representative_annual_salary": 1350000.0,
+          "currency": "INR",
+          "original_min": 1200000.0,
+          "original_max": 1500000.0,
+          "original_currency": "INR",
+          "original_period": "annual",
+          "predicted": false,
+          "exchange_rate": 1.0,
+          "exchange_rate_date": "2026-11-17",
+          "exchange_rate_source": "identity",
+          "assumptions": []
+        },
+        {
+          "posting_id": "simulated-adzuna:software-029",
+          "representative_annual_salary": 1450000.0,
+          "currency": "INR",
+          "original_min": 1300000.0,
+          "original_max": 1600000.0,
+          "original_currency": "INR",
+          "original_period": "annual",
+          "predicted": false,
+          "exchange_rate": 1.0,
+          "exchange_rate_date": "2026-11-15",
+          "exchange_rate_source": "identity",
+          "assumptions": []
+        },
+        {
+          "posting_id": "simulated-adzuna:software-030",
+          "representative_annual_salary": 1500000.0,
+          "currency": "INR",
+          "original_min": 1350000.0,
+          "original_max": 1650000.0,
+          "original_currency": "INR",
+          "original_period": "annual",
+          "predicted": false,
+          "exchange_rate": 1.0,
+          "exchange_rate_date": "2026-11-14",
+          "exchange_rate_source": "identity",
+          "assumptions": []
+        },
+        {
+          "posting_id": "simulated-adzuna:software-032",
+          "representative_annual_salary": 1100000.0,
+          "currency": "INR",
+          "original_min": 950000.0,
+          "original_max": 1250000.0,
+          "original_currency": "INR",
+          "original_period": "annual",
+          "predicted": false,
+          "exchange_rate": 1.0,
+          "exchange_rate_date": "2026-11-12",
+          "exchange_rate_source": "identity",
+          "assumptions": []
+        },
+        {
+          "posting_id": "simulated-adzuna:software-033",
+          "representative_annual_salary": 1150000.0,
+          "currency": "INR",
+          "original_min": 1000000.0,
+          "original_max": 1300000.0,
+          "original_currency": "INR",
+          "original_period": "annual",
+          "predicted": false,
+          "exchange_rate": 1.0,
+          "exchange_rate_date": "2026-11-11",
+          "exchange_rate_source": "identity",
+          "assumptions": []
+        },
+        {
+          "posting_id": "simulated-adzuna:software-035",
+          "representative_annual_salary": 1250000.0,
+          "currency": "INR",
+          "original_min": 1100000.0,
+          "original_max": 1400000.0,
+          "original_currency": "INR",
+          "original_period": "annual",
+          "predicted": false,
+          "exchange_rate": 1.0,
+          "exchange_rate_date": "2026-11-09",
+          "exchange_rate_source": "identity",
+          "assumptions": []
+        },
+        {
+          "posting_id": "simulated-adzuna:software-036",
+          "representative_annual_salary": 1300000.0,
+          "currency": "INR",
+          "original_min": 1150000.0,
+          "original_max": 1450000.0,
+          "original_currency": "INR",
+          "original_period": "annual",
+          "predicted": false,
+          "exchange_rate": 1.0,
+          "exchange_rate_date": "2026-11-08",
+          "exchange_rate_source": "identity",
+          "assumptions": []
+        },
+        {
+          "posting_id": "simulated-adzuna:software-038",
+          "representative_annual_salary": 1400000.0,
+          "currency": "INR",
+          "original_min": 1250000.0,
+          "original_max": 1550000.0,
+          "original_currency": "INR",
+          "original_period": "annual",
+          "predicted": false,
+          "exchange_rate": 1.0,
+          "exchange_rate_date": "2026-11-06",
+          "exchange_rate_source": "identity",
+          "assumptions": []
+        },
+        {
+          "posting_id": "simulated-adzuna:software-039",
+          "representative_annual_salary": 1450000.0,
+          "currency": "INR",
+          "original_min": 1300000.0,
+          "original_max": 1600000.0,
+          "original_currency": "INR",
+          "original_period": "annual",
+          "predicted": false,
+          "exchange_rate": 1.0,
+          "exchange_rate_date": "2026-11-05",
+          "exchange_rate_source": "identity",
+          "assumptions": []
+        }
+      ],
+      "exclusions": [
+        {
+          "posting_id": "simulated-adzuna:software-022",
+          "reason": "No parseable compensation was disclosed.",
+          "original_string": null
+        },
+        {
+          "posting_id": "simulated-adzuna:software-025",
+          "reason": "No parseable compensation was disclosed.",
+          "original_string": null
+        },
+        {
+          "posting_id": "simulated-adzuna:software-028",
+          "reason": "No parseable compensation was disclosed.",
+          "original_string": null
+        },
+        {
+          "posting_id": "simulated-adzuna:software-031",
+          "reason": "No parseable compensation was disclosed.",
+          "original_string": null
+        },
+        {
+          "posting_id": "simulated-adzuna:software-034",
+          "reason": "No parseable compensation was disclosed.",
+          "original_string": null
+        },
+        {
+          "posting_id": "simulated-adzuna:software-037",
+          "reason": "No parseable compensation was disclosed.",
+          "original_string": null
+        },
+        {
+          "posting_id": "simulated-adzuna:software-040",
+          "reason": "No parseable compensation was disclosed.",
+          "original_string": null
+        }
+      ],
+      "assumptions": [
+        "Annualized hourly compensation assumes 2,080 working hours per year.",
+        "INR selected as the documented default currency for India.",
+        "simulated-adzuna:software-022: No compensation was disclosed.",
+        "simulated-adzuna:software-025: No compensation was disclosed.",
+        "simulated-adzuna:software-028: No compensation was disclosed.",
+        "simulated-adzuna:software-031: No compensation was disclosed.",
+        "simulated-adzuna:software-034: No compensation was disclosed.",
+        "simulated-adzuna:software-037: No compensation was disclosed.",
+        "simulated-adzuna:software-040: No compensation was disclosed."
+      ],
+      "exchange_rate_sources": [
+        "identity"
+      ]
+    },
+    "skills": {
+      "relevant_postings": 20,
+      "skills": [
+        {
+          "skill": "SQL",
+          "posting_count": 10,
+          "percentage": 50.0,
+          "supporting_posting_ids": [
+            "simulated-adzuna:software-021",
+            "simulated-adzuna:software-025",
+            "simulated-adzuna:software-026",
+            "simulated-adzuna:software-027",
+            "simulated-adzuna:software-031",
+            "simulated-adzuna:software-032",
+            "simulated-adzuna:software-033",
+            "simulated-adzuna:software-037",
+            "simulated-adzuna:software-038",
+            "simulated-adzuna:software-039"
+          ]
+        },
+        {
+          "skill": "JavaScript",
+          "posting_count": 8,
+          "percentage": 40.0,
+          "supporting_posting_ids": [
+            "simulated-adzuna:software-021",
+            "simulated-adzuna:software-022",
+            "simulated-adzuna:software-027",
+            "simulated-adzuna:software-028",
+            "simulated-adzuna:software-033",
+            "simulated-adzuna:software-034",
+            "simulated-adzuna:software-039",
+            "simulated-adzuna:software-040"
+          ]
+        },
+        {
+          "skill": "Docker",
+          "posting_count": 7,
+          "percentage": 35.0,
+          "supporting_posting_ids": [
+            "simulated-adzuna:software-022",
+            "simulated-adzuna:software-023",
+            "simulated-adzuna:software-028",
+            "simulated-adzuna:software-029",
+            "simulated-adzuna:software-034",
+            "simulated-adzuna:software-035",
+            "simulated-adzuna:software-040"
+          ]
+        },
+        {
+          "skill": "PostgreSQL",
+          "posting_count": 7,
+          "percentage": 35.0,
+          "supporting_posting_ids": [
+            "simulated-adzuna:software-021",
+            "simulated-adzuna:software-026",
+            "simulated-adzuna:software-027",
+            "simulated-adzuna:software-032",
+            "simulated-adzuna:software-033",
+            "simulated-adzuna:software-038",
+            "simulated-adzuna:software-039"
+          ]
+        },
+        {
+          "skill": "AWS",
+          "posting_count": 6,
+          "percentage": 30.0,
+          "supporting_posting_ids": [
+            "simulated-adzuna:software-023",
+            "simulated-adzuna:software-024",
+            "simulated-adzuna:software-029",
+            "simulated-adzuna:software-030",
+            "simulated-adzuna:software-035",
+            "simulated-adzuna:software-036"
+          ]
+        },
+        {
+          "skill": "Python",
+          "posting_count": 6,
+          "percentage": 30.0,
+          "supporting_posting_ids": [
+            "simulated-adzuna:software-024",
+            "simulated-adzuna:software-025",
+            "simulated-adzuna:software-030",
+            "simulated-adzuna:software-031",
+            "simulated-adzuna:software-036",
+            "simulated-adzuna:software-037"
+          ]
+        }
+      ],
+      "posting_skills": {
+        "simulated-adzuna:software-021": [
+          "JavaScript",
+          "PostgreSQL",
+          "SQL"
+        ],
+        "simulated-adzuna:software-022": [
+          "Docker",
+          "JavaScript"
+        ],
+        "simulated-adzuna:software-023": [
+          "AWS",
+          "Docker"
+        ],
+        "simulated-adzuna:software-024": [
+          "AWS",
+          "Python"
+        ],
+        "simulated-adzuna:software-025": [
+          "Python",
+          "SQL"
+        ],
+        "simulated-adzuna:software-026": [
+          "PostgreSQL",
+          "SQL"
+        ],
+        "simulated-adzuna:software-027": [
+          "JavaScript",
+          "PostgreSQL",
+          "SQL"
+        ],
+        "simulated-adzuna:software-028": [
+          "Docker",
+          "JavaScript"
+        ],
+        "simulated-adzuna:software-029": [
+          "AWS",
+          "Docker"
+        ],
+        "simulated-adzuna:software-030": [
+          "AWS",
+          "Python"
+        ],
+        "simulated-adzuna:software-031": [
+          "Python",
+          "SQL"
+        ],
+        "simulated-adzuna:software-032": [
+          "PostgreSQL",
+          "SQL"
+        ],
+        "simulated-adzuna:software-033": [
+          "JavaScript",
+          "PostgreSQL",
+          "SQL"
+        ],
+        "simulated-adzuna:software-034": [
+          "Docker",
+          "JavaScript"
+        ],
+        "simulated-adzuna:software-035": [
+          "AWS",
+          "Docker"
+        ],
+        "simulated-adzuna:software-036": [
+          "AWS",
+          "Python"
+        ],
+        "simulated-adzuna:software-037": [
+          "Python",
+          "SQL"
+        ],
+        "simulated-adzuna:software-038": [
+          "PostgreSQL",
+          "SQL"
+        ],
+        "simulated-adzuna:software-039": [
+          "JavaScript",
+          "PostgreSQL",
+          "SQL"
+        ],
+        "simulated-adzuna:software-040": [
+          "Docker",
+          "JavaScript"
+        ]
+      },
+      "failed_posting_ids": [],
+      "notes": []
+    },
+    "confidence_notes": {
+      "posting_volume": {
+        "level": "Medium",
+        "supporting_posting_count": 20,
+        "justification": "Based on 20 supporting postings and 100% evidence quality. Counts are based on retrieved unique postings only."
+      },
+      "recent_demand": {
+        "level": "Medium",
+        "supporting_posting_count": 10,
+        "justification": "Based on 10 supporting postings and 100% evidence quality. Posting dates are not a measure of candidate availability."
+      },
+      "employer_concentration": {
+        "level": "Low",
+        "supporting_posting_count": 7,
+        "justification": "Based on 7 supporting postings and 100% evidence quality."
+      },
+      "compensation": {
+        "level": "Medium",
+        "supporting_posting_count": 13,
+        "justification": "Based on 13 supporting postings and 65% evidence quality. Only parseable, period-known, convertible salaries are included."
+      },
+      "skills": {
+        "level": "Medium",
+        "supporting_posting_count": 20,
+        "justification": "Based on 20 supporting postings and 100% evidence quality. Skills are included only when supported by quoted source evidence."
+      }
+    },
+    "hiring_outlook": "Hard to fill",
+    "hiring_outlook_reason": "Recent postings and broad skill demand indicate active competition; postings do not measure available candidate supply.",
+    "assumptions": [
+      "Annualized hourly compensation assumes 2,080 working hours per year.",
+      "INR selected as the documented default currency for India.",
+      "simulated-adzuna:software-022: No compensation was disclosed.",
+      "simulated-adzuna:software-025: No compensation was disclosed.",
+      "simulated-adzuna:software-028: No compensation was disclosed.",
+      "simulated-adzuna:software-031: No compensation was disclosed.",
+      "simulated-adzuna:software-034: No compensation was disclosed.",
+      "simulated-adzuna:software-037: No compensation was disclosed.",
+      "simulated-adzuna:software-040: No compensation was disclosed.",
+      "Exchange rates sourced from identity."
+    ],
+    "exclusions": [
+      "simulated-adzuna:software-022: No parseable compensation was disclosed.",
+      "simulated-adzuna:software-025: No parseable compensation was disclosed.",
+      "simulated-adzuna:software-028: No parseable compensation was disclosed.",
+      "simulated-adzuna:software-031: No parseable compensation was disclosed.",
+      "simulated-adzuna:software-034: No parseable compensation was disclosed.",
+      "simulated-adzuna:software-037: No parseable compensation was disclosed.",
+      "simulated-adzuna:software-040: No parseable compensation was disclosed."
+    ],
+    "warnings": []
+  }
+}

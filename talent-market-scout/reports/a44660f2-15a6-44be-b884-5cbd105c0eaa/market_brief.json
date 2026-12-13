@@ -1,0 +1,157 @@
+{
+  "role": "Software Engineer",
+  "location": "India",
+  "summary": "The Software Engineer market in India included 0 relevant unique job postings as of 2026-12-13. 0 postings were dated within the last 30 days; job-posting data does not establish available candidate supply.",
+  "insights": [
+    {
+      "finding": "0 relevant unique postings were analysed.",
+      "confidence": "Low",
+      "justification": "Based on 0 supporting postings and 0% evidence quality. Counts are based on retrieved unique postings only.",
+      "supporting_posting_count": 0,
+      "supporting_posting_ids": []
+    },
+    {
+      "finding": "0 postings were dated within the last 30 days.",
+      "confidence": "Low",
+      "justification": "Based on 0 supporting postings and 0% evidence quality. Posting dates are not a measure of candidate availability.",
+      "supporting_posting_count": 0,
+      "supporting_posting_ids": []
+    },
+    {
+      "finding": "Compensation was disclosed by 0 of 0 relevant postings (0.0%); no valid market range could be calculated.",
+      "confidence": "Low",
+      "justification": "Based on 0 supporting postings and 0% evidence quality. Only parseable, period-known, convertible salaries are included.",
+      "supporting_posting_count": 0,
+      "supporting_posting_ids": []
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "salary_band": {
+      "available": false,
+      "currency": "INR",
+      "period": "annual",
+      "p25": null,
+      "p75": null,
+      "unavailable_reason": "Insufficient valid, period-known and currency-normalized salary evidence."
+    },
+    "top_skills": []
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "Evidence is sparse; this is a cautious directional assessment, not a measure of candidate supply."
+  },
+  "run_notes": {
+    "original_request": "Software Engineer, India",
+    "clarification_questions": [],
+    "human_answers": {},
+    "unique_postings_analysed": 0,
+    "relevant_postings": 0,
+    "analysed_postings": 0,
+    "failed_postings": 0,
+    "search_retries_used": 2,
+    "target_currency": "INR",
+    "salary_period": "annual",
+    "assumptions": [
+      "Annualized hourly compensation assumes 2,080 working hours per year.",
+      "INR selected as the documented default currency for India."
+    ],
+    "exclusions": [],
+    "analysis_warnings": [
+      "Structured market narrative failed after 2 attempt(s): GoogleRateLimitError. Deterministic summary used."
+    ],
+    "data_limitations": [
+      "Job postings are a proxy for observed hiring demand, not actual candidate supply.",
+      "Salary statistics include only parsed salaries with known periods and verified currency conversion."
+    ],
+    "analysis_date": "2026-12-13"
+  },
+  "statistics": {
+    "analysis_date": "2026-12-13T13:34:37.269879Z",
+    "demand": {
+      "as_of": "2026-12-13T13:34:37.269879Z",
+      "total_relevant_postings": 0,
+      "last_7_days": 0,
+      "days_8_to_30": 0,
+      "days_31_to_90": 0,
+      "older_than_90_days": 0,
+      "unknown_date_count": 0,
+      "future_date_count": 0,
+      "recency_supporting_ids": {
+        "7": [],
+        "8_30": [],
+        "31_90": [],
+        "older": [],
+        "unknown": [],
+        "future": []
+      },
+      "employer_counts": [],
+      "top_employers": [],
+      "notes": []
+    },
+    "compensation": {
+      "relevant_postings": 0,
+      "disclosed_postings": 0,
+      "parseable_postings": 0,
+      "normalized_postings": 0,
+      "predicted_postings": 0,
+      "excluded_postings": 0,
+      "disclosure_percentage": 0.0,
+      "target_currency": "INR",
+      "salary_period": "annual",
+      "p25": null,
+      "p50": null,
+      "p75": null,
+      "iqr": null,
+      "observations": [],
+      "exclusions": [],
+      "assumptions": [
+        "Annualized hourly compensation assumes 2,080 working hours per year.",
+        "INR selected as the documented default currency for India."
+      ],
+      "exchange_rate_sources": []
+    },
+    "skills": {
+      "relevant_postings": 0,
+      "skills": [],
+      "posting_skills": {},
+      "failed_posting_ids": [],
+      "notes": []
+    },
+    "confidence_notes": {
+      "posting_volume": {
+        "level": "Low",
+        "supporting_posting_count": 0,
+        "justification": "Based on 0 supporting postings and 0% evidence quality. Counts are based on retrieved unique postings only."
+      },
+      "recent_demand": {
+        "level": "Low",
+        "supporting_posting_count": 0,
+        "justification": "Based on 0 supporting postings and 0% evidence quality. Posting dates are not a measure of candidate availability."
+      },
+      "employer_concentration": {
+        "level": "Low",
+        "supporting_posting_count": 0,
+        "justification": "Based on 0 supporting postings and 0% evidence quality."
+      },
+      "compensation": {
+        "level": "Low",
+        "supporting_posting_count": 0,
+        "justification": "Based on 0 supporting postings and 0% evidence quality. Only parseable, period-known, convertible salaries are included."
+      },
+      "skills": {
+        "level": "Low",
+        "supporting_posting_count": 0,
+        "justification": "Based on 0 supporting postings and 0% evidence quality. Skills are included only when supported by quoted source evidence."
+      }
+    },
+    "hiring_outlook": "Competitive",
+    "hiring_outlook_reason": "Evidence is sparse; this is a cautious directional assessment, not a measure of candidate supply.",
+    "assumptions": [
+      "Annualized hourly compensation assumes 2,080 working hours per year.",
+      "INR selected as the documented default currency for India."
+    ],
+    "exclusions": [],
+    "warnings": []
+  }
+}

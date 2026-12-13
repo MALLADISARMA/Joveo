@@ -1,0 +1,621 @@
+{
+  "role": "Software Engineer",
+  "location": "India",
+  "summary": "Hiring activity for Software Engineer roles across India reflects ongoing recruitment across several organizations. Advertised opportunities emphasize competencies in areas such as Java, microservices, and Git.",
+  "insights": [
+    {
+      "finding": "11 relevant unique postings were analysed.",
+      "confidence": "Medium",
+      "justification": "Based on 11 supporting postings and 100% evidence quality. Counts are based on retrieved unique postings only.",
+      "supporting_posting_count": 11,
+      "supporting_posting_ids": [
+        "adzuna:5999307713",
+        "adzuna:5999307408",
+        "adzuna:5984821232",
+        "adzuna:5993596775",
+        "adzuna:5995981886",
+        "adzuna:5994804650",
+        "adzuna:5973100329",
+        "adzuna:5989199679",
+        "adzuna:5991336921",
+        "adzuna:5988297324",
+        "adzuna:5971870221"
+      ]
+    },
+    {
+      "finding": "11 postings were dated within the last 30 days.",
+      "confidence": "Medium",
+      "justification": "Based on 11 supporting postings and 100% evidence quality. Posting dates are not a measure of candidate availability.",
+      "supporting_posting_count": 11,
+      "supporting_posting_ids": [
+        "adzuna:5999307713",
+        "adzuna:5999307408",
+        "adzuna:5993596775",
+        "adzuna:5995981886",
+        "adzuna:5994804650",
+        "adzuna:5984821232",
+        "adzuna:5973100329",
+        "adzuna:5989199679",
+        "adzuna:5991336921",
+        "adzuna:5988297324",
+        "adzuna:5971870221"
+      ]
+    },
+    {
+      "finding": "JLL had 2 postings.",
+      "confidence": "Low",
+      "justification": "Based on 2 supporting postings and 100% evidence quality.",
+      "supporting_posting_count": 2,
+      "supporting_posting_ids": [
+        "adzuna:5999307408",
+        "adzuna:5999307713"
+      ]
+    },
+    {
+      "finding": "3i Infotech Limited had 1 postings.",
+      "confidence": "Low",
+      "justification": "Based on 2 supporting postings and 100% evidence quality.",
+      "supporting_posting_count": 1,
+      "supporting_posting_ids": [
+        "adzuna:5991336921"
+      ]
+    },
+    {
+      "finding": "BP had 1 postings.",
+      "confidence": "Low",
+      "justification": "Based on 2 supporting postings and 100% evidence quality.",
+      "supporting_posting_count": 1,
+      "supporting_posting_ids": [
+        "adzuna:5988297324"
+      ]
+    },
+    {
+      "finding": "Compensation was disclosed by 2 of 11 relevant postings (18.2%); no valid market range could be calculated.",
+      "confidence": "Low",
+      "justification": "Based on 0 supporting postings and 0% evidence quality. Only parseable, period-known, convertible salaries are included.",
+      "supporting_posting_count": 0,
+      "supporting_posting_ids": []
+    },
+    {
+      "finding": "code reviews appeared in 1 postings (9.1%).",
+      "confidence": "Medium",
+      "justification": "Based on 11 supporting postings and 100% evidence quality. Skills are included only when supported by quoted source evidence.",
+      "supporting_posting_count": 1,
+      "supporting_posting_ids": [
+        "adzuna:5991336921"
+      ]
+    },
+    {
+      "finding": "Data Migration appeared in 1 postings (9.1%).",
+      "confidence": "Medium",
+      "justification": "Based on 11 supporting postings and 100% evidence quality. Skills are included only when supported by quoted source evidence.",
+      "supporting_posting_count": 1,
+      "supporting_posting_ids": [
+        "adzuna:5993596775"
+      ]
+    },
+    {
+      "finding": "debugging appeared in 1 postings (9.1%).",
+      "confidence": "Medium",
+      "justification": "Based on 11 supporting postings and 100% evidence quality. Skills are included only when supported by quoted source evidence.",
+      "supporting_posting_count": 1,
+      "supporting_posting_ids": [
+        "adzuna:5991336921"
+      ]
+    },
+    {
+      "finding": "Git appeared in 1 postings (9.1%).",
+      "confidence": "Medium",
+      "justification": "Based on 11 supporting postings and 100% evidence quality. Skills are included only when supported by quoted source evidence.",
+      "supporting_posting_count": 1,
+      "supporting_posting_ids": [
+        "adzuna:5991336921"
+      ]
+    },
+    {
+      "finding": "Java appeared in 1 postings (9.1%).",
+      "confidence": "Medium",
+      "justification": "Based on 11 supporting postings and 100% evidence quality. Skills are included only when supported by quoted source evidence.",
+      "supporting_posting_count": 1,
+      "supporting_posting_ids": [
+        "adzuna:5991336921"
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "salary_band": {
+      "available": false,
+      "currency": "INR",
+      "period": "annual",
+      "p25": null,
+      "p75": null,
+      "unavailable_reason": "Insufficient valid, period-known and currency-normalized salary evidence."
+    },
+    "top_skills": [
+      "code reviews",
+      "Data Migration",
+      "debugging",
+      "Git",
+      "Java"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Hard to fill",
+    "reason": "Recent postings and broad skill demand indicate active competition; postings do not measure available candidate supply."
+  },
+  "run_notes": {
+    "original_request": "Software Engineer, India",
+    "clarification_questions": [],
+    "human_answers": {},
+    "unique_postings_analysed": 11,
+    "relevant_postings": 11,
+    "analysed_postings": 11,
+    "failed_postings": 0,
+    "search_retries_used": 0,
+    "target_currency": "INR",
+    "salary_period": "annual",
+    "assumptions": [
+      "Annualized hourly compensation assumes 2,080 working hours per year.",
+      "INR selected as the documented default currency for India.",
+      "adzuna:5999307713: No compensation was disclosed.",
+      "adzuna:5999307408: No compensation was disclosed.",
+      "adzuna:5984821232: No compensation was disclosed.",
+      "adzuna:5993596775: Salary period is missing or unrecognized.",
+      "adzuna:5993596775: Salary currency is missing or unrecognized.",
+      "adzuna:5995981886: No compensation was disclosed.",
+      "adzuna:5994804650: No compensation was disclosed.",
+      "adzuna:5973100329: No compensation was disclosed.",
+      "adzuna:5989199679: Salary period is missing or unrecognized.",
+      "adzuna:5989199679: Salary currency is missing or unrecognized.",
+      "adzuna:5991336921: No compensation was disclosed.",
+      "adzuna:5988297324: No compensation was disclosed.",
+      "adzuna:5971870221: No compensation was disclosed."
+    ],
+    "exclusions": [
+      "adzuna:5999307713: No parseable compensation was disclosed.",
+      "adzuna:5999307408: No parseable compensation was disclosed.",
+      "adzuna:5984821232: No parseable compensation was disclosed.",
+      "adzuna:5993596775: Salary currency is missing or ambiguous.",
+      "adzuna:5995981886: No parseable compensation was disclosed.",
+      "adzuna:5994804650: No parseable compensation was disclosed.",
+      "adzuna:5973100329: No parseable compensation was disclosed.",
+      "adzuna:5989199679: Salary currency is missing or ambiguous.",
+      "adzuna:5991336921: No parseable compensation was disclosed.",
+      "adzuna:5988297324: No parseable compensation was disclosed.",
+      "adzuna:5971870221: No parseable compensation was disclosed."
+    ],
+    "analysis_warnings": [
+      "Some model-returned evidence was rejected as unsupported."
+    ],
+    "data_limitations": [
+      "Job postings are a proxy for observed hiring demand, not actual candidate supply.",
+      "Salary statistics include only parsed salaries with known periods and verified currency conversion."
+    ],
+    "analysis_date": "2026-12-13"
+  },
+  "statistics": {
+    "analysis_date": "2026-12-13T09:29:22.829141Z",
+    "demand": {
+      "as_of": "2026-12-13T09:29:22.829141Z",
+      "total_relevant_postings": 11,
+      "last_7_days": 5,
+      "days_8_to_30": 6,
+      "days_31_to_90": 0,
+      "older_than_90_days": 0,
+      "unknown_date_count": 0,
+      "future_date_count": 0,
+      "recency_supporting_ids": {
+        "7": [
+          "adzuna:5999307713",
+          "adzuna:5999307408",
+          "adzuna:5993596775",
+          "adzuna:5995981886",
+          "adzuna:5994804650"
+        ],
+        "8_30": [
+          "adzuna:5984821232",
+          "adzuna:5973100329",
+          "adzuna:5989199679",
+          "adzuna:5991336921",
+          "adzuna:5988297324",
+          "adzuna:5971870221"
+        ],
+        "31_90": [],
+        "older": [],
+        "unknown": [],
+        "future": []
+      },
+      "employer_counts": [
+        {
+          "employer": "JLL",
+          "posting_count": 2,
+          "supporting_posting_ids": [
+            "adzuna:5999307408",
+            "adzuna:5999307713"
+          ]
+        },
+        {
+          "employer": "3i Infotech Limited",
+          "posting_count": 1,
+          "supporting_posting_ids": [
+            "adzuna:5991336921"
+          ]
+        },
+        {
+          "employer": "BP",
+          "posting_count": 1,
+          "supporting_posting_ids": [
+            "adzuna:5988297324"
+          ]
+        },
+        {
+          "employer": "Capgemini",
+          "posting_count": 1,
+          "supporting_posting_ids": [
+            "adzuna:5995981886"
+          ]
+        },
+        {
+          "employer": "Commonwealth Bank of Australia",
+          "posting_count": 1,
+          "supporting_posting_ids": [
+            "adzuna:5971870221"
+          ]
+        },
+        {
+          "employer": "GE HealthCare",
+          "posting_count": 1,
+          "supporting_posting_ids": [
+            "adzuna:5973100329"
+          ]
+        },
+        {
+          "employer": "h2o.ai",
+          "posting_count": 1,
+          "supporting_posting_ids": [
+            "adzuna:5984821232"
+          ]
+        },
+        {
+          "employer": "Natwest Group",
+          "posting_count": 1,
+          "supporting_posting_ids": [
+            "adzuna:5994804650"
+          ]
+        },
+        {
+          "employer": "PRYDAN CONSULTANCY SERVICES PRIVATE LIMITED",
+          "posting_count": 1,
+          "supporting_posting_ids": [
+            "adzuna:5989199679"
+          ]
+        },
+        {
+          "employer": "Tekwissen India",
+          "posting_count": 1,
+          "supporting_posting_ids": [
+            "adzuna:5993596775"
+          ]
+        }
+      ],
+      "top_employers": [
+        "JLL",
+        "3i Infotech Limited",
+        "BP",
+        "Capgemini",
+        "Commonwealth Bank of Australia",
+        "GE HealthCare",
+        "h2o.ai",
+        "Natwest Group",
+        "PRYDAN CONSULTANCY SERVICES PRIVATE LIMITED",
+        "Tekwissen India"
+      ],
+      "notes": []
+    },
+    "compensation": {
+      "relevant_postings": 11,
+      "disclosed_postings": 2,
+      "parseable_postings": 2,
+      "normalized_postings": 0,
+      "predicted_postings": 0,
+      "excluded_postings": 11,
+      "disclosure_percentage": 18.181818181818183,
+      "target_currency": "INR",
+      "salary_period": "annual",
+      "p25": null,
+      "p50": null,
+      "p75": null,
+      "iqr": null,
+      "observations": [],
+      "exclusions": [
+        {
+          "posting_id": "adzuna:5999307713",
+          "reason": "No parseable compensation was disclosed.",
+          "original_string": null
+        },
+        {
+          "posting_id": "adzuna:5999307408",
+          "reason": "No parseable compensation was disclosed.",
+          "original_string": null
+        },
+        {
+          "posting_id": "adzuna:5984821232",
+          "reason": "No parseable compensation was disclosed.",
+          "original_string": null
+        },
+        {
+          "posting_id": "adzuna:5993596775",
+          "reason": "Salary currency is missing or ambiguous.",
+          "original_string": null
+        },
+        {
+          "posting_id": "adzuna:5995981886",
+          "reason": "No parseable compensation was disclosed.",
+          "original_string": null
+        },
+        {
+          "posting_id": "adzuna:5994804650",
+          "reason": "No parseable compensation was disclosed.",
+          "original_string": null
+        },
+        {
+          "posting_id": "adzuna:5973100329",
+          "reason": "No parseable compensation was disclosed.",
+          "original_string": null
+        },
+        {
+          "posting_id": "adzuna:5989199679",
+          "reason": "Salary currency is missing or ambiguous.",
+          "original_string": null
+        },
+        {
+          "posting_id": "adzuna:5991336921",
+          "reason": "No parseable compensation was disclosed.",
+          "original_string": null
+        },
+        {
+          "posting_id": "adzuna:5988297324",
+          "reason": "No parseable compensation was disclosed.",
+          "original_string": null
+        },
+        {
+          "posting_id": "adzuna:5971870221",
+          "reason": "No parseable compensation was disclosed.",
+          "original_string": null
+        }
+      ],
+      "assumptions": [
+        "Annualized hourly compensation assumes 2,080 working hours per year.",
+        "INR selected as the documented default currency for India.",
+        "adzuna:5999307713: No compensation was disclosed.",
+        "adzuna:5999307408: No compensation was disclosed.",
+        "adzuna:5984821232: No compensation was disclosed.",
+        "adzuna:5993596775: Salary period is missing or unrecognized.",
+        "adzuna:5993596775: Salary currency is missing or unrecognized.",
+        "adzuna:5995981886: No compensation was disclosed.",
+        "adzuna:5994804650: No compensation was disclosed.",
+        "adzuna:5973100329: No compensation was disclosed.",
+        "adzuna:5989199679: Salary period is missing or unrecognized.",
+        "adzuna:5989199679: Salary currency is missing or unrecognized.",
+        "adzuna:5991336921: No compensation was disclosed.",
+        "adzuna:5988297324: No compensation was disclosed.",
+        "adzuna:5971870221: No compensation was disclosed."
+      ],
+      "exchange_rate_sources": []
+    },
+    "skills": {
+      "relevant_postings": 11,
+      "skills": [
+        {
+          "skill": "code reviews",
+          "posting_count": 1,
+          "percentage": 9.090909090909092,
+          "supporting_posting_ids": [
+            "adzuna:5991336921"
+          ]
+        },
+        {
+          "skill": "Data Migration",
+          "posting_count": 1,
+          "percentage": 9.090909090909092,
+          "supporting_posting_ids": [
+            "adzuna:5993596775"
+          ]
+        },
+        {
+          "skill": "debugging",
+          "posting_count": 1,
+          "percentage": 9.090909090909092,
+          "supporting_posting_ids": [
+            "adzuna:5991336921"
+          ]
+        },
+        {
+          "skill": "Git",
+          "posting_count": 1,
+          "percentage": 9.090909090909092,
+          "supporting_posting_ids": [
+            "adzuna:5991336921"
+          ]
+        },
+        {
+          "skill": "Java",
+          "posting_count": 1,
+          "percentage": 9.090909090909092,
+          "supporting_posting_ids": [
+            "adzuna:5991336921"
+          ]
+        },
+        {
+          "skill": "microservices",
+          "posting_count": 1,
+          "percentage": 9.090909090909092,
+          "supporting_posting_ids": [
+            "adzuna:5991336921"
+          ]
+        },
+        {
+          "skill": "REST APIs",
+          "posting_count": 1,
+          "percentage": 9.090909090909092,
+          "supporting_posting_ids": [
+            "adzuna:5991336921"
+          ]
+        },
+        {
+          "skill": "RESTful APIs",
+          "posting_count": 1,
+          "percentage": 9.090909090909092,
+          "supporting_posting_ids": [
+            "adzuna:5991336921"
+          ]
+        },
+        {
+          "skill": "scrum",
+          "posting_count": 1,
+          "percentage": 9.090909090909092,
+          "supporting_posting_ids": [
+            "adzuna:5973100329"
+          ]
+        },
+        {
+          "skill": "Software Engineering",
+          "posting_count": 1,
+          "percentage": 9.090909090909092,
+          "supporting_posting_ids": [
+            "adzuna:5995981886"
+          ]
+        },
+        {
+          "skill": "Spring Boot",
+          "posting_count": 1,
+          "percentage": 9.090909090909092,
+          "supporting_posting_ids": [
+            "adzuna:5991336921"
+          ]
+        },
+        {
+          "skill": "SQL databases",
+          "posting_count": 1,
+          "percentage": 9.090909090909092,
+          "supporting_posting_ids": [
+            "adzuna:5991336921"
+          ]
+        },
+        {
+          "skill": "Testing",
+          "posting_count": 1,
+          "percentage": 9.090909090909092,
+          "supporting_posting_ids": [
+            "adzuna:5971870221"
+          ]
+        },
+        {
+          "skill": "unit testing",
+          "posting_count": 1,
+          "percentage": 9.090909090909092,
+          "supporting_posting_ids": [
+            "adzuna:5991336921"
+          ]
+        }
+      ],
+      "posting_skills": {
+        "adzuna:5999307713": [],
+        "adzuna:5999307408": [],
+        "adzuna:5984821232": [],
+        "adzuna:5993596775": [
+          "Data Migration"
+        ],
+        "adzuna:5995981886": [
+          "Software Engineering"
+        ],
+        "adzuna:5994804650": [],
+        "adzuna:5973100329": [
+          "scrum"
+        ],
+        "adzuna:5989199679": [],
+        "adzuna:5991336921": [
+          "code reviews",
+          "debugging",
+          "Git",
+          "Java",
+          "microservices",
+          "REST APIs",
+          "RESTful APIs",
+          "Spring Boot",
+          "SQL databases",
+          "unit testing"
+        ],
+        "adzuna:5988297324": [],
+        "adzuna:5971870221": [
+          "Testing"
+        ]
+      },
+      "failed_posting_ids": [],
+      "notes": []
+    },
+    "confidence_notes": {
+      "posting_volume": {
+        "level": "Medium",
+        "supporting_posting_count": 11,
+        "justification": "Based on 11 supporting postings and 100% evidence quality. Counts are based on retrieved unique postings only."
+      },
+      "recent_demand": {
+        "level": "Medium",
+        "supporting_posting_count": 11,
+        "justification": "Based on 11 supporting postings and 100% evidence quality. Posting dates are not a measure of candidate availability."
+      },
+      "employer_concentration": {
+        "level": "Low",
+        "supporting_posting_count": 2,
+        "justification": "Based on 2 supporting postings and 100% evidence quality."
+      },
+      "compensation": {
+        "level": "Low",
+        "supporting_posting_count": 0,
+        "justification": "Based on 0 supporting postings and 0% evidence quality. Only parseable, period-known, convertible salaries are included."
+      },
+      "skills": {
+        "level": "Medium",
+        "supporting_posting_count": 11,
+        "justification": "Based on 11 supporting postings and 100% evidence quality. Skills are included only when supported by quoted source evidence."
+      }
+    },
+    "hiring_outlook": "Hard to fill",
+    "hiring_outlook_reason": "Recent postings and broad skill demand indicate active competition; postings do not measure available candidate supply.",
+    "assumptions": [
+      "Annualized hourly compensation assumes 2,080 working hours per year.",
+      "INR selected as the documented default currency for India.",
+      "adzuna:5999307713: No compensation was disclosed.",
+      "adzuna:5999307408: No compensation was disclosed.",
+      "adzuna:5984821232: No compensation was disclosed.",
+      "adzuna:5993596775: Salary period is missing or unrecognized.",
+      "adzuna:5993596775: Salary currency is missing or unrecognized.",
+      "adzuna:5995981886: No compensation was disclosed.",
+      "adzuna:5994804650: No compensation was disclosed.",
+      "adzuna:5973100329: No compensation was disclosed.",
+      "adzuna:5989199679: Salary period is missing or unrecognized.",
+      "adzuna:5989199679: Salary currency is missing or unrecognized.",
+      "adzuna:5991336921: No compensation was disclosed.",
+      "adzuna:5988297324: No compensation was disclosed.",
+      "adzuna:5971870221: No compensation was disclosed."
+    ],
+    "exclusions": [
+      "adzuna:5999307713: No parseable compensation was disclosed.",
+      "adzuna:5999307408: No parseable compensation was disclosed.",
+      "adzuna:5984821232: No parseable compensation was disclosed.",
+      "adzuna:5993596775: Salary currency is missing or ambiguous.",
+      "adzuna:5995981886: No parseable compensation was disclosed.",
+      "adzuna:5994804650: No parseable compensation was disclosed.",
+      "adzuna:5973100329: No parseable compensation was disclosed.",
+      "adzuna:5989199679: Salary currency is missing or ambiguous.",
+      "adzuna:5991336921: No parseable compensation was disclosed.",
+      "adzuna:5988297324: No parseable compensation was disclosed.",
+      "adzuna:5971870221: No parseable compensation was disclosed."
+    ],
+    "warnings": [
+      "Some model-returned evidence was rejected as unsupported."
+    ]
+  }
+}

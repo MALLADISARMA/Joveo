@@ -1,0 +1,319 @@
+Metadata-Version: 2.4
+Name: talent-market-scout
+Version: 0.1.0
+Summary: LangGraph talent market research, analysis, and reporting agent
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: langgraph>=1.0.0
+Requires-Dist: langchain-core>=1.0.0
+Requires-Dist: langchain-google-genai>=2.0.0
+Requires-Dist: httpx>=0.27.0
+Requires-Dist: pydantic>=2.0.0
+Requires-Dist: python-dotenv>=1.0.0
+Requires-Dist: fastapi>=0.115.0
+Requires-Dist: uvicorn>=0.30.0
+Requires-Dist: reportlab>=4.2.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0.0; extra == "dev"
+Requires-Dist: ruff>=0.6.0; extra == "dev"
+
+# Talent Market Scout
+
+Talent Market Scout is a LangGraph application for evidence-backed hiring-market
+research. It retrieves job postings, removes duplicates, analyses salary and skills
+data, and generates validated JSON and Markdown market briefs. A FastAPI service and
+React dashboard provide a web interface to the existing workflow.
+
+## Implemented phases
+
+### Phase 1: Intake
+- Deterministic role/location parsing and clarification questions.
+- Human-in-the-loop interruption through `interrupt()`.
+- Resume support through `Command(resume=...)`.
+- In-memory LangGraph checkpointing keyed by `thread_id`.
+
+### Phase 2: Retrieval
+- Deterministic search plans and role-title variants.
+- Adzuna provider using `httpx`.
+- LangChain `search_jobs` tool and LangGraph `ToolNode`.
+- Search constraints for role, location, country, date range, radius, and limits.
+- Duplicate query and posting rejection.
+- Tool-call budgets and at-most-two search broadening retries.
+
+### Phase 3: Analysis and reporting
+- Sequential, lossless analysis batches.
+- Python-calculated demand, recency, employer, salary, percentile, and IQR values.
+- Evidence-constrained skill extraction with alias normalization.
+- Dated and attributable currency conversion; missing FX or periods exclude salaries.
+- Pydantic-validated market briefs and JSON/Markdown exports.
+- LLM narrative output is bounded and falls back to a deterministic summary.
+
+### Phase 4: Production hardening and CLI
+- Missing/invalid credentials and environment values are reported safely.
+- Adzuna timeout, connection, HTTP, rate-limit, JSON, and malformed-item handling.
+- Provider failures can proceed to bounded search broadening and preserve valid data.
+- Malformed postings, invalid LLM structures, partial batches, and report validation
+  failures are retained or surfaced without exposing credentials.
+- Clean `python -m talent_market_scout` CLI with argument and exit-code validation.
+- Deterministic simulated success and failure/recovery examples.
+
+### Phase 5: Web application
+- FastAPI endpoints adapt the existing LangGraph workflow for the web; discovery
+  and analysis business logic remains in the graph.
+- On-demand, formatted PDF exports of Markdown market briefs, with JSON downloads
+  retained.
+- React, TypeScript, Vite, and Tailwind dashboard for overview, search, job
+  exploration, market insights, execution monitoring, reports, and settings.
+- SQLite stores execution history, events, collected job snapshots, and report
+  content; each execution receives its own report directory.
+- Live status polling, workflow events, and human-clarification resume.
+- Offline backend integration and frontend interaction tests.
+
+## Architecture
+
+```text
+CLI or React dashboard
+  -> FastAPI adapter (dashboard API)
+  -> LangGraph StateGraph
+     -> Intake
+     -> Search planning and guarded ToolNode
+     -> Adzuna provider
+     -> Deduplication and relevance filtering
+     -> Sequential batch analysis
+     -> Statistics and market brief generation
+     -> Pydantic validation
+     -> JSON and Markdown reporting
+  -> SQLite execution/job/report snapshots
+```
+
+Numerical insights are calculated by Python. The LLM may only provide constrained
+text and structured skill/narrative output.
+
+## Technology stack
+
+- Python 3.11+
+- LangGraph and LangChain Core
+- Pydantic
+- `httpx`
+- Google Gemini integration (opt-in)
+- Adzuna API
+- FastAPI, SQLite
+- React, TypeScript, Vite, Tailwind CSS, Recharts, Lucide
+- ReportLab for on-demand PDF report downloads
+- pytest and Ruff
+
+## Directory structure
+
+```text
+src/talent_market_scout/
+  analysis/       Demand, salary, skill, confidence, and brief calculations
+  graph/          LangGraph nodes, state, routing, and graph builder
+  providers/      Adzuna and provider interfaces
+  reporting/      Validated JSON and Markdown writers
+  search/         Planning, deduplication, relevance, and retry logic
+  schemas/        Pydantic contracts
+  tools/          Validated LangChain search tool
+  api/            FastAPI routes, request schemas, execution service, SQLite store
+  cli.py          CLI argument and execution handling
+  __main__.py     python -m entry point
+frontend/         React dashboard, API client, and frontend tests
+tests/            Offline backend tests for Phases 1-5
+examples/         Simulated Phase 4 success/failure outputs
+docs/             Technical phase summaries
+data/             Local SQLite database (created at runtime; ignored by Git)
+reports/          Default local report destination
+```
+
+## Installation (Windows PowerShell)
+
+```powershell
+cd E:\joveo\talent-market-scout
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -e ".[dev]"
+Copy-Item .env.example .env
+```
+
+Never commit or share `.env`. API keys are read only from environment variables
+and are not written into reports or routine error messages.
+
+## API setup
+
+Configure `.env`:
+
+```dotenv
+LLM_PROVIDER=google
+GOOGLE_API_KEY=
+GOOGLE_MODEL=gemini-3.8-flash
+LIVE_LLM_ENABLED=false
+
+ADZUNA_APP_ID=
+ADZUNA_APP_KEY=
+ADZUNA_DEFAULT_COUNTRY=in
+ADZUNA_TIMEOUT_SECONDS=15
+ADZUNA_MAX_TRANSPORT_RETRIES=2
+ADZUNA_RESULTS_PER_PAGE=20
+ADZUNA_MAX_PAGES_PER_QUERY=2
+```
+
+`gemini-3.8-flash` is the documented stable model default. Use a model ID currently
+listed in Google AI Studio and available to your API key; retired model IDs may
+return a model-not-found error. The CLI reports a sanitized provider rejection
+reason when Google declines a request.
+
+Live CLI retrieval requires all Adzuna credentials and:
+
+```dotenv
+LIVE_LLM_ENABLED=true
+GOOGLE_API_KEY=<your-key>
+```
+
+Additional defaults are documented in `.env.example`, including batch size,
+posting thresholds, retry limits, confidence thresholds, and tool-call budgets.
+
+## Web application
+
+The backend and frontend run in separate terminals from the project directory.
+The development server proxies `/api` requests to `http://127.0.0.1:8000`.
+
+Terminal 1 — start the API:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+python -m uvicorn talent_market_scout.api.main:app --reload --host 127.0.0.1 --port 8000
+```
+
+Terminal 2 — install and start the dashboard:
+
+```powershell
+cd frontend
+npm ci
+npm run dev
+```
+
+Open the Vite URL (normally `http://localhost:5173`). Configure
+`FRONTEND_ORIGINS` in `.env` to include the exact browser origin when it differs
+from the default. To point the frontend at a separately hosted API, set
+`VITE_API_BASE_URL` before starting Vite. Provider credentials stay in the
+backend environment and are never sent to the browser.
+
+The dashboard offers:
+
+- Overview of completed work, observed roles/skills, recent executions, and reports.
+- Validated search submission and live status/event monitoring, including
+  clarification prompts and resume.
+- Job explorer filters for keyword, location, employer, skill, salary range, and
+  sorting.
+- Market insights for demand recency, annual salary percentiles, and observed skills.
+- JSON/Markdown report preview and download, plus a provider-configuration status
+  view that does not return credential values. Market brief downloads are PDF.
+
+API endpoints are under `/api`: `health`, `dashboard/summary`, `settings`,
+`search`, `search/{execution_id}`, `search/{execution_id}/jobs`,
+`search/{execution_id}/insights`, `search/{execution_id}/events`,
+`search/{execution_id}/resume`, and `reports`.
+`GET /api/reports/{report_id}/pdf` renders the saved Markdown brief as a PDF;
+passing either the JSON or Markdown report ID for that execution resolves the
+same market brief.
+
+## CLI usage
+
+Show help:
+
+```powershell
+python -m talent_market_scout --help
+python -m talent_market_scout run --help
+```
+
+Run a live workflow:
+
+```powershell
+python -m talent_market_scout run --role "Software Engineer" --location "India"
+python -m talent_market_scout run --role "AI Engineer" --location "Bangalore" --max-results 50 --format json
+python -m talent_market_scout run --role "Data Analyst" --location "Austin, Texas" --max-results 25 --format markdown --output reports\data-analyst
+python -m talent_market_scout run --role "Software Engineer" --location "India" --format both --thread-id engineering-india-1
+```
+
+`--format` accepts `json`, `markdown`, or `both`. `--max-results` accepts 1-500.
+The CLI uses exit code `0` for success, `2` for argument/configuration problems,
+`1` for workflow/report failure, and `3` for a clarification interruption.
+
+## Testing
+
+Run the complete offline suite:
+
+```powershell
+python -m pytest -q
+ruff check src tests examples
+python -m compileall -q src tests examples
+```
+
+The test suite explicitly disables live LLM access, even if your local `.env`
+enables it, and uses mocked providers/models.
+
+Run frontend checks after installing frontend dependencies:
+
+```powershell
+cd frontend
+npm ci
+npm test
+npm run lint
+npm run build
+```
+
+Focused phases:
+
+```powershell
+python -m pytest -q tests/test_intake.py
+python -m pytest -q tests/test_phase2.py
+python -m pytest -q tests/test_phase3.py
+python -m pytest -q tests/test_phase4.py
+```
+
+## Offline demonstrations
+
+```powershell
+python -m talent_market_scout.demo
+python -m talent_market_scout.demo_phase3
+python -m examples.phase4_samples
+```
+
+The Phase 3 and Phase 4 demonstrations use synthetic records and no live API quota.
+The Phase 4 sample script generates:
+
+- [Sample success JSON](examples/sample-success/market_brief.json)
+- [Sample success Markdown](examples/sample-success/market_brief.md)
+- [Failure/recovery JSON](examples/sample-failure-recovery/market_brief.json)
+- [Failure/recovery Markdown](examples/sample-failure-recovery/market_brief.md)
+
+## Reliability behavior
+
+- Search and HTTP retries have separate, explicit limits.
+- Search broadening stops after at most two levels.
+- Tool calls are capped per attempt and per run.
+- Duplicate provider records and repeated queries are removed.
+- Malformed provider records are skipped individually.
+- Missing salaries remain visible but do not create compensation observations.
+- Partial skill/batch failures remain in report notes and failed-posting lists.
+- Invalid environment values produce a configuration error rather than an unbounded
+  traceback.
+- LangGraph in-memory checkpoints support interruption and resume for the active
+  process; cross-process persistence is not included.
+
+## Known limitations
+
+- Adzuna and live Gemini credentials and network access are required for live CLI runs.
+- Live Adzuna and Gemini calls are not exercised by the automated suite.
+- Currency conversion is not live: cross-currency analysis requires an injected,
+  dated, attributable rate provider.
+- Unknown salary periods and ambiguous symbol-only currencies are excluded.
+- Posting data is a proxy for observed hiring demand, not actual candidate supply
+  or hiring volume.
+- The existing checkpoint is process-memory-only.
+- API clarification resume is process-local; a server restart does not recover
+  the graph's in-memory checkpoint, although execution and partial result snapshots
+  remain in SQLite.
+- The API does not include user authentication or authorization. Bind it to
+  localhost or a trusted network; do not expose it directly to the public internet.
+- Production hosting, container deployment, and paid infrastructure are not
+  included.

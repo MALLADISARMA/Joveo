@@ -1,0 +1,20 @@
+{
+  "original_request": "Engineer, Texas",
+  "questions": [
+    {
+      "field": "specialization",
+      "question": "Which type of engineer are you hiring: Software, Civil, Mechanical or another specialization?"
+    },
+    {
+      "field": "target_area",
+      "question": "Are you targeting a specific city in Texas or the entire state?"
+    }
+  ],
+  "human_answers": {
+    "specialization": "Software",
+    "target_area": "Austin"
+  },
+  "resumed_same_thread": true,
+  "thread_id": "assessment-ambiguous-request-f9fc138d-3dba-4dba-babe-863363906f29",
+  "data_notice": "SYNTHETIC SAMPLE DATA ONLY. These fixture postings are not live job-market evidence and must not be used for hiring or compensation decisions."
+}

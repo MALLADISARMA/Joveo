@@ -1,0 +1,476 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "This synthetic sample illustrates the Data Analyst market in Bangalore. Its fixture postings do not represent real hiring demand.",
+  "insights": [
+    {
+      "finding": "6 relevant unique postings were analysed.",
+      "confidence": "Low",
+      "justification": "Based on 6 supporting postings and 100% evidence quality. Counts are based on retrieved unique postings only.",
+      "supporting_posting_count": 6,
+      "supporting_posting_ids": [
+        "synthetic-assessment-fixture:in-001",
+        "synthetic-assessment-fixture:in-002",
+        "synthetic-assessment-fixture:in-003",
+        "synthetic-assessment-fixture:in-004",
+        "synthetic-assessment-fixture:in-005",
+        "synthetic-assessment-fixture:in-006"
+      ]
+    },
+    {
+      "finding": "6 postings were dated within the last 30 days.",
+      "confidence": "Low",
+      "justification": "Based on 6 supporting postings and 100% evidence quality. Posting dates are not a measure of candidate availability.",
+      "supporting_posting_count": 6,
+      "supporting_posting_ids": [
+        "synthetic-assessment-fixture:in-001",
+        "synthetic-assessment-fixture:in-002",
+        "synthetic-assessment-fixture:in-003",
+        "synthetic-assessment-fixture:in-004",
+        "synthetic-assessment-fixture:in-005",
+        "synthetic-assessment-fixture:in-006"
+      ]
+    },
+    {
+      "finding": "Demo Works had 2 postings.",
+      "confidence": "Low",
+      "justification": "Based on 2 supporting postings and 100% evidence quality.",
+      "supporting_posting_count": 2,
+      "supporting_posting_ids": [
+        "synthetic-assessment-fixture:in-003",
+        "synthetic-assessment-fixture:in-006"
+      ]
+    },
+    {
+      "finding": "Example Analytics had 2 postings.",
+      "confidence": "Low",
+      "justification": "Based on 2 supporting postings and 100% evidence quality.",
+      "supporting_posting_count": 2,
+      "supporting_posting_ids": [
+        "synthetic-assessment-fixture:in-001",
+        "synthetic-assessment-fixture:in-004"
+      ]
+    },
+    {
+      "finding": "Sample Systems had 2 postings.",
+      "confidence": "Low",
+      "justification": "Based on 2 supporting postings and 100% evidence quality.",
+      "supporting_posting_count": 2,
+      "supporting_posting_ids": [
+        "synthetic-assessment-fixture:in-002",
+        "synthetic-assessment-fixture:in-005"
+      ]
+    },
+    {
+      "finding": "Annual compensation P25-P50-P75 was 1,112,500-1,175,000-1,237,500 INR; salary disclosure was 100.0%.",
+      "confidence": "Low",
+      "justification": "Based on 6 supporting postings and 100% evidence quality. Only parseable, period-known, convertible salaries are included.",
+      "supporting_posting_count": 6,
+      "supporting_posting_ids": [
+        "synthetic-assessment-fixture:in-001",
+        "synthetic-assessment-fixture:in-002",
+        "synthetic-assessment-fixture:in-003",
+        "synthetic-assessment-fixture:in-004",
+        "synthetic-assessment-fixture:in-005",
+        "synthetic-assessment-fixture:in-006"
+      ]
+    },
+    {
+      "finding": "SQL appeared in 5 postings (83.3%).",
+      "confidence": "Low",
+      "justification": "Based on 6 supporting postings and 100% evidence quality. Skills are included only when supported by quoted source evidence.",
+      "supporting_posting_count": 5,
+      "supporting_posting_ids": [
+        "synthetic-assessment-fixture:in-001",
+        "synthetic-assessment-fixture:in-002",
+        "synthetic-assessment-fixture:in-004",
+        "synthetic-assessment-fixture:in-005",
+        "synthetic-assessment-fixture:in-006"
+      ]
+    },
+    {
+      "finding": "Python appeared in 3 postings (50.0%).",
+      "confidence": "Low",
+      "justification": "Based on 6 supporting postings and 100% evidence quality. Skills are included only when supported by quoted source evidence.",
+      "supporting_posting_count": 3,
+      "supporting_posting_ids": [
+        "synthetic-assessment-fixture:in-001",
+        "synthetic-assessment-fixture:in-003",
+        "synthetic-assessment-fixture:in-005"
+      ]
+    },
+    {
+      "finding": "Docker appeared in 2 postings (33.3%).",
+      "confidence": "Low",
+      "justification": "Based on 6 supporting postings and 100% evidence quality. Skills are included only when supported by quoted source evidence.",
+      "supporting_posting_count": 2,
+      "supporting_posting_ids": [
+        "synthetic-assessment-fixture:in-003",
+        "synthetic-assessment-fixture:in-006"
+      ]
+    },
+    {
+      "finding": "PostgreSQL appeared in 2 postings (33.3%).",
+      "confidence": "Low",
+      "justification": "Based on 6 supporting postings and 100% evidence quality. Skills are included only when supported by quoted source evidence.",
+      "supporting_posting_count": 2,
+      "supporting_posting_ids": [
+        "synthetic-assessment-fixture:in-002",
+        "synthetic-assessment-fixture:in-005"
+      ]
+    },
+    {
+      "finding": "AWS appeared in 1 postings (16.7%).",
+      "confidence": "Low",
+      "justification": "Based on 6 supporting postings and 100% evidence quality. Skills are included only when supported by quoted source evidence.",
+      "supporting_posting_count": 1,
+      "supporting_posting_ids": [
+        "synthetic-assessment-fixture:in-003"
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "salary_band": {
+      "available": true,
+      "currency": "INR",
+      "period": "annual",
+      "p25": 1112500.0,
+      "p75": 1237500.0,
+      "unavailable_reason": null
+    },
+    "top_skills": [
+      "SQL",
+      "Python",
+      "Docker",
+      "PostgreSQL",
+      "AWS"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "No hiring outlook can be inferred from synthetic demonstration data."
+  },
+  "run_notes": {
+    "original_request": "Data Analyst, Bangalore",
+    "clarification_questions": [],
+    "human_answers": {},
+    "unique_postings_analysed": 6,
+    "relevant_postings": 6,
+    "analysed_postings": 6,
+    "failed_postings": 0,
+    "search_retries_used": 0,
+    "target_currency": "INR",
+    "salary_period": "annual",
+    "assumptions": [
+      "Annualized hourly compensation assumes 2,080 working hours per year.",
+      "INR selected as the documented default currency for Bangalore.",
+      "Exchange rates sourced from identity."
+    ],
+    "exclusions": [],
+    "analysis_warnings": [
+      "SYNTHETIC SAMPLE DATA ONLY. These fixture postings are not live job-market evidence and must not be used for hiring or compensation decisions."
+    ],
+    "data_limitations": [
+      "Job postings are a proxy for observed hiring demand, not actual candidate supply.",
+      "Salary statistics include only parsed salaries with known periods and verified currency conversion."
+    ],
+    "analysis_date": "2026-12-13"
+  },
+  "statistics": {
+    "analysis_date": "2026-12-13T13:54:39.305439Z",
+    "demand": {
+      "as_of": "2026-12-13T13:54:39.305439Z",
+      "total_relevant_postings": 6,
+      "last_7_days": 6,
+      "days_8_to_30": 0,
+      "days_31_to_90": 0,
+      "older_than_90_days": 0,
+      "unknown_date_count": 0,
+      "future_date_count": 0,
+      "recency_supporting_ids": {
+        "7": [
+          "synthetic-assessment-fixture:in-001",
+          "synthetic-assessment-fixture:in-002",
+          "synthetic-assessment-fixture:in-003",
+          "synthetic-assessment-fixture:in-004",
+          "synthetic-assessment-fixture:in-005",
+          "synthetic-assessment-fixture:in-006"
+        ],
+        "8_30": [],
+        "31_90": [],
+        "older": [],
+        "unknown": [],
+        "future": []
+      },
+      "employer_counts": [
+        {
+          "employer": "Demo Works",
+          "posting_count": 2,
+          "supporting_posting_ids": [
+            "synthetic-assessment-fixture:in-003",
+            "synthetic-assessment-fixture:in-006"
+          ]
+        },
+        {
+          "employer": "Example Analytics",
+          "posting_count": 2,
+          "supporting_posting_ids": [
+            "synthetic-assessment-fixture:in-001",
+            "synthetic-assessment-fixture:in-004"
+          ]
+        },
+        {
+          "employer": "Sample Systems",
+          "posting_count": 2,
+          "supporting_posting_ids": [
+            "synthetic-assessment-fixture:in-002",
+            "synthetic-assessment-fixture:in-005"
+          ]
+        }
+      ],
+      "top_employers": [
+        "Demo Works",
+        "Example Analytics",
+        "Sample Systems"
+      ],
+      "notes": []
+    },
+    "compensation": {
+      "relevant_postings": 6,
+      "disclosed_postings": 6,
+      "parseable_postings": 6,
+      "normalized_postings": 6,
+      "predicted_postings": 0,
+      "excluded_postings": 0,
+      "disclosure_percentage": 100.0,
+      "target_currency": "INR",
+      "salary_period": "annual",
+      "p25": 1112500.0,
+      "p50": 1175000.0,
+      "p75": 1237500.0,
+      "iqr": 125000.0,
+      "observations": [
+        {
+          "posting_id": "synthetic-assessment-fixture:in-001",
+          "representative_annual_salary": 1050000.0,
+          "currency": "INR",
+          "original_min": 900000.0,
+          "original_max": 1200000.0,
+          "original_currency": "INR",
+          "original_period": "annual",
+          "predicted": false,
+          "exchange_rate": 1.0,
+          "exchange_rate_date": "2026-12-13",
+          "exchange_rate_source": "identity",
+          "assumptions": []
+        },
+        {
+          "posting_id": "synthetic-assessment-fixture:in-002",
+          "representative_annual_salary": 1100000.0,
+          "currency": "INR",
+          "original_min": 950000.0,
+          "original_max": 1250000.0,
+          "original_currency": "INR",
+          "original_period": "annual",
+          "predicted": false,
+          "exchange_rate": 1.0,
+          "exchange_rate_date": "2026-12-12",
+          "exchange_rate_source": "identity",
+          "assumptions": []
+        },
+        {
+          "posting_id": "synthetic-assessment-fixture:in-003",
+          "representative_annual_salary": 1150000.0,
+          "currency": "INR",
+          "original_min": 1000000.0,
+          "original_max": 1300000.0,
+          "original_currency": "INR",
+          "original_period": "annual",
+          "predicted": false,
+          "exchange_rate": 1.0,
+          "exchange_rate_date": "2026-12-11",
+          "exchange_rate_source": "identity",
+          "assumptions": []
+        },
+        {
+          "posting_id": "synthetic-assessment-fixture:in-004",
+          "representative_annual_salary": 1200000.0,
+          "currency": "INR",
+          "original_min": 1050000.0,
+          "original_max": 1350000.0,
+          "original_currency": "INR",
+          "original_period": "annual",
+          "predicted": false,
+          "exchange_rate": 1.0,
+          "exchange_rate_date": "2026-12-10",
+          "exchange_rate_source": "identity",
+          "assumptions": []
+        },
+        {
+          "posting_id": "synthetic-assessment-fixture:in-005",
+          "representative_annual_salary": 1250000.0,
+          "currency": "INR",
+          "original_min": 1100000.0,
+          "original_max": 1400000.0,
+          "original_currency": "INR",
+          "original_period": "annual",
+          "predicted": false,
+          "exchange_rate": 1.0,
+          "exchange_rate_date": "2026-12-09",
+          "exchange_rate_source": "identity",
+          "assumptions": []
+        },
+        {
+          "posting_id": "synthetic-assessment-fixture:in-006",
+          "representative_annual_salary": 1300000.0,
+          "currency": "INR",
+          "original_min": 1150000.0,
+          "original_max": 1450000.0,
+          "original_currency": "INR",
+          "original_period": "annual",
+          "predicted": false,
+          "exchange_rate": 1.0,
+          "exchange_rate_date": "2026-12-08",
+          "exchange_rate_source": "identity",
+          "assumptions": []
+        }
+      ],
+      "exclusions": [],
+      "assumptions": [
+        "Annualized hourly compensation assumes 2,080 working hours per year.",
+        "INR selected as the documented default currency for Bangalore."
+      ],
+      "exchange_rate_sources": [
+        "identity"
+      ]
+    },
+    "skills": {
+      "relevant_postings": 6,
+      "skills": [
+        {
+          "skill": "SQL",
+          "posting_count": 5,
+          "percentage": 83.33333333333334,
+          "supporting_posting_ids": [
+            "synthetic-assessment-fixture:in-001",
+            "synthetic-assessment-fixture:in-002",
+            "synthetic-assessment-fixture:in-004",
+            "synthetic-assessment-fixture:in-005",
+            "synthetic-assessment-fixture:in-006"
+          ]
+        },
+        {
+          "skill": "Python",
+          "posting_count": 3,
+          "percentage": 50.0,
+          "supporting_posting_ids": [
+            "synthetic-assessment-fixture:in-001",
+            "synthetic-assessment-fixture:in-003",
+            "synthetic-assessment-fixture:in-005"
+          ]
+        },
+        {
+          "skill": "Docker",
+          "posting_count": 2,
+          "percentage": 33.33333333333333,
+          "supporting_posting_ids": [
+            "synthetic-assessment-fixture:in-003",
+            "synthetic-assessment-fixture:in-006"
+          ]
+        },
+        {
+          "skill": "PostgreSQL",
+          "posting_count": 2,
+          "percentage": 33.33333333333333,
+          "supporting_posting_ids": [
+            "synthetic-assessment-fixture:in-002",
+            "synthetic-assessment-fixture:in-005"
+          ]
+        },
+        {
+          "skill": "AWS",
+          "posting_count": 1,
+          "percentage": 16.666666666666664,
+          "supporting_posting_ids": [
+            "synthetic-assessment-fixture:in-003"
+          ]
+        },
+        {
+          "skill": "JavaScript",
+          "posting_count": 1,
+          "percentage": 16.666666666666664,
+          "supporting_posting_ids": [
+            "synthetic-assessment-fixture:in-004"
+          ]
+        }
+      ],
+      "posting_skills": {
+        "synthetic-assessment-fixture:in-001": [
+          "Python",
+          "SQL"
+        ],
+        "synthetic-assessment-fixture:in-002": [
+          "PostgreSQL",
+          "SQL"
+        ],
+        "synthetic-assessment-fixture:in-003": [
+          "AWS",
+          "Docker",
+          "Python"
+        ],
+        "synthetic-assessment-fixture:in-004": [
+          "JavaScript",
+          "SQL"
+        ],
+        "synthetic-assessment-fixture:in-005": [
+          "PostgreSQL",
+          "Python",
+          "SQL"
+        ],
+        "synthetic-assessment-fixture:in-006": [
+          "Docker",
+          "SQL"
+        ]
+      },
+      "failed_posting_ids": [],
+      "notes": []
+    },
+    "confidence_notes": {
+      "posting_volume": {
+        "level": "Low",
+        "supporting_posting_count": 6,
+        "justification": "Based on 6 supporting postings and 100% evidence quality. Counts are based on retrieved unique postings only."
+      },
+      "recent_demand": {
+        "level": "Low",
+        "supporting_posting_count": 6,
+        "justification": "Based on 6 supporting postings and 100% evidence quality. Posting dates are not a measure of candidate availability."
+      },
+      "employer_concentration": {
+        "level": "Low",
+        "supporting_posting_count": 2,
+        "justification": "Based on 2 supporting postings and 100% evidence quality."
+      },
+      "compensation": {
+        "level": "Low",
+        "supporting_posting_count": 6,
+        "justification": "Based on 6 supporting postings and 100% evidence quality. Only parseable, period-known, convertible salaries are included."
+      },
+      "skills": {
+        "level": "Low",
+        "supporting_posting_count": 6,
+        "justification": "Based on 6 supporting postings and 100% evidence quality. Skills are included only when supported by quoted source evidence."
+      }
+    },
+    "hiring_outlook": "Competitive",
+    "hiring_outlook_reason": "Evidence is sparse; this is a cautious directional assessment, not a measure of candidate supply.",
+    "assumptions": [
+      "Annualized hourly compensation assumes 2,080 working hours per year.",
+      "INR selected as the documented default currency for Bangalore.",
+      "Exchange rates sourced from identity."
+    ],
+    "exclusions": [],
+    "warnings": []
+  }
+}
