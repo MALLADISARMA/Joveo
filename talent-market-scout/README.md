@@ -165,20 +165,22 @@ record and upload the screen recording separately.
 
 ## Clone and install (Windows PowerShell)
 
-Replace `YOUR-USER` with the GitHub account or organization that hosts the
-repository. If the code is already on your machine, start from the project root:
-the directory containing `pyproject.toml`.
+Clone the repository, then enter the application folder. If the code is already
+on your machine, the application folder is `Joveo\talent-market-scout`, which
+contains `pyproject.toml`.
 
 ```powershell
-git clone https://github.com/YOUR-USER/talent-market-scout.git
-Set-Location talent-market-scout
+git clone https://github.com/MALLADISARMA/Joveo.git
+Set-Location .\Joveo\talent-market-scout
 
 py -3.12 -m venv .venv
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 python -m pip install -e ".[dev]"
-Copy-Item .env.example .env
+if (-not (Test-Path .env)) {
+    Copy-Item .env.example .env
+}
 ```
 
 If `.env` already exists, keep it and do not overwrite it with the example.
@@ -192,7 +194,7 @@ and API.
 Install the frontend dependencies from a second PowerShell terminal:
 
 ```powershell
-Set-Location talent-market-scout\frontend
+Set-Location .\Joveo\talent-market-scout\frontend
 npm ci
 ```
 
@@ -228,10 +230,10 @@ Run the backend and frontend in **separate terminals**.
 
 ### Terminal 1 — FastAPI backend
 
-From the project root:
+Start the terminal in `Joveo\talent-market-scout`, the directory containing
+`pyproject.toml`:
 
 ```powershell
-Set-Location talent-market-scout
 .\.venv\Scripts\Activate.ps1
 python -m uvicorn talent_market_scout.api.main:app --reload --host 127.0.0.1 --port 8000
 ```
@@ -241,7 +243,7 @@ Keep this terminal open. The API binds to localhost for local development.
 ### Terminal 2 — React dashboard
 
 ```powershell
-Set-Location talent-market-scout\frontend
+Set-Location .\Joveo\talent-market-scout\frontend
 npm run dev
 ```
 
@@ -381,7 +383,7 @@ enables it, and uses mocked providers/models.
 Run frontend checks after installing frontend dependencies:
 
 ```powershell
-Set-Location frontend
+Set-Location .\Joveo\talent-market-scout\frontend
 npm ci
 npm test
 npm run lint
