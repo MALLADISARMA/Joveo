@@ -13,7 +13,9 @@ dashboard expose the same workflow through a local web application.
 The application source is in [`talent-market-scout/`](talent-market-scout/).
 This repository-level README is the GitHub landing page; see the
 [complete application README](talent-market-scout/README.md) for all configuration,
-CLI, testing, API, and troubleshooting details.
+CLI, testing, API, and troubleshooting details. The full
+[system design and API documentation](talent-market-scout/docs/PROJECT_DOCUMENTATION.md)
+covers the graph, providers, LLM boundaries, endpoints, and local setup.
 
 ## System design
 

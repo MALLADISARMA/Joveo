@@ -10,6 +10,10 @@ workflow through a local web application.
 > supply or actual hiring outcomes. The included sample reports use synthetic
 > fixtures and are not real market evidence.
 
+For the full system design, graph workflow, provider/LLM details, API reference,
+and setup guide, see
+[Project Documentation](docs/PROJECT_DOCUMENTATION.md).
+
 ## Contents
 
 - [What it does](#what-it-does)
